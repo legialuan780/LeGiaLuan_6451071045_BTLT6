@@ -12,7 +12,7 @@ class HomeNavigation extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
 
-      // 🔥 khai báo routes
+      // khai báo routes
       routes: {
         AppRoutes.home: (context) => const HomeScreen(),
         AppRoutes.about: (context) => const AboutScreen(),

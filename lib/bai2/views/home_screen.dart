@@ -18,7 +18,7 @@ class _HomeScreenState extends State<HomeScreen> {
       Navigator.pushNamed(
         context,
         AppRoutes.profile,
-        arguments: _nameController.text, // 🔥 truyền dữ liệu
+        arguments: _nameController.text, //  truyền dữ liệu
       );
     }
   }

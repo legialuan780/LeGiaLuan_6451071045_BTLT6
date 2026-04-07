@@ -5,6 +5,6 @@ import 'bai3/app/setting_app.dart';
 
 void main() {
   //runApp(const HomeNavigation());
-  //runApp(const MyApp());
-  runApp(const SettingApp());
+  runApp(const MyApp());
+  //runApp(const SettingApp());
 }
